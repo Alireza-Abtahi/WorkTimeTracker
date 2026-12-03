@@ -10,19 +10,6 @@ import android.graphics.Color;
 import android.graphics.drawable.GradientDrawable;
 import android.view.*;
 import android.widget.*;
-
-
-import android.os.Handler;
-import android.graphics.drawable.GradientDrawable;
-
-import android.app.*;
-import android.os.Bundle;
-import android.content.*;
-import android.database.*;
-import android.database.sqlite.*;
-import android.graphics.Color;
-import android.view.*;
-import android.widget.*;
 import java.text.*;
 import java.util.*;
 import java.io.*;
